@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: acl-scout
+abstract: "Watch the commands an application sends to Valkey or Redis and generate the smallest ACL that allows them"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/acl-scout
+license: MIT
+version: 1.0.0
+date-released: "2026-12-29"

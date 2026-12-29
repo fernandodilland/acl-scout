@@ -1,0 +1,24 @@
+[package]
+name = "acl-scout"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Watch the commands an application sends to Valkey or Redis and generate the smallest ACL that allows them"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/acl-scout"
+documentation = "https://docs.rs/acl-scout"
+readme = "README.md"
+keywords = ["valkey", "redis", "acl", "security", "least-privilege"]
+categories = ["database", "command-line-utilities", "authentication"]
+exclude = [".github/", "docs/", "tools/"]
+
+[dev-dependencies]
+proptest = "1"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
